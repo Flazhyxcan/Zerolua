@@ -1,0 +1,118 @@
+/* Zero Lua — visual rework layer.
+   Loaded AFTER the compiled Tailwind stylesheet. All rules here are
+   intentionally OUTSIDE any @layer, so per the CSS cascade they beat every
+   @layer rule in index-CuWc7Gm0.css regardless of source order — meaning
+   the overrides below apply without touching the compiled bundle at all.
+
+   Strategy: the app was ~90% "flat green terminal" (emerald-400/500 used
+   everywhere) which is exactly the generic obfuscator-site look. We retheme
+   the emerald tokens onto the cyan/magenta pair the app already ships
+   (--primary / --accent) but barely uses, then layer in depth, motion and
+   glow so it stops reading as a plain dark HTML page. */
+
+:root {
+	/* retarget every emerald-* utility (bg-emerald-400, text-emerald-500,
+	   border-emerald-400/50, bg-emerald-950/10, ...) onto a cyan/teal pair */
+	--color-emerald-300: #8af4ff;
+	--color-emerald-400: #22e7ff;
+	--color-emerald-500: #00c2d1;
+	--color-emerald-950: #031418;
+
+	/* a little more contrast on secondary text */
+	--color-zinc-300: #c7cdd9;
+
+	/* base surface gets real depth instead of flat #06070a */
+	--background: radial-gradient(1200px 700px at 12% -10%, #0c2430 0%, transparent 60%),
+		radial-gradient(1000px 650px at 110% 10%, #2a0b24 0%, transparent 55%),
+		radial-gradient(900px 600px at 50% 120%, #06181c 0%, transparent 60%),
+		#05070a;
+	--card: #0a0f14cc;
+	--border: #1c2a33;
+	--ring: #22e7ff;
+	--primary: #22e7ff;
+	--accent: #ff2d9e;
+}
+
+html {
+	background: #05070a;
+}
+
+body {
+	background-attachment: fixed, fixed, fixed, fixed;
+	animation: zl-bg-drift 22s ease-in-out infinite alternate;
+}
+
+@keyframes zl-bg-drift {
+	0% { background-position: 0% 0%, 100% 0%, 50% 100%, 0 0; }
+	100% { background-position: 4% 6%, 94% 8%, 46% 94%, 0 0; }
+}
+
+/* headings: gradient text + a faint neon lift instead of flat white/green */
+h1, h2, h3 {
+	background: linear-gradient(135deg, #eafcff 0%, #8af4ff 45%, #22e7ff 75%, #ff2d9e 120%);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+	text-shadow: 0 0 24px rgba(34, 231, 255, 0.18);
+	letter-spacing: -0.01em;
+}
+
+/* anything using the emerald text/icon color gets a soft glow instead of
+   sitting flat on the dark background */
+[class*="text-emerald-4"],
+[class*="text-emerald-3"],
+[class*="text-primary"] {
+	filter: drop-shadow(0 0 6px rgba(34, 231, 255, 0.45));
+}
+
+[class*="text-accent"] {
+	filter: drop-shadow(0 0 6px rgba(255, 45, 158, 0.45));
+}
+
+/* cards / panels: glass + hairline glow border on hover */
+[class*="rounded-2xl"],
+[class*="rounded-xl"],
+[class*="rounded-3xl"] {
+	backdrop-filter: blur(14px) saturate(130%);
+	-webkit-backdrop-filter: blur(14px) saturate(130%);
+	transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;
+}
+
+[class*="border"][class*="rounded"]:hover {
+	border-color: rgba(34, 231, 255, 0.45) !important;
+	box-shadow: 0 0 0 1px rgba(34, 231, 255, 0.12), 0 12px 40px -8px rgba(34, 231, 255, 0.25);
+}
+
+/* primary buttons: neon glow + lift on hover, no longer a flat fill */
+[class*="bg-primary"] {
+	box-shadow: 0 0 0 1px rgba(34, 231, 255, 0.35), 0 8px 28px -6px rgba(34, 231, 255, 0.55);
+	transition: box-shadow .25s ease, transform .2s ease, filter .2s ease;
+}
+[class*="bg-primary"]:hover {
+	transform: translateY(-1px);
+	filter: brightness(1.08);
+	box-shadow: 0 0 0 1px rgba(34, 231, 255, 0.55), 0 10px 34px -4px rgba(34, 231, 255, 0.7);
+}
+
+/* thin animated top accent line so the page doesn't read as a static doc */
+body::before {
+	content: "";
+	position: fixed;
+	top: 0; left: 0; right: 0;
+	height: 2px;
+	z-index: 50;
+	pointer-events: none;
+	background: linear-gradient(90deg, transparent, #22e7ff, #ff2d9e, transparent);
+	background-size: 200% 100%;
+	animation: zl-scan 6s linear infinite;
+	opacity: .55;
+}
+@keyframes zl-scan {
+	0% { background-position: 200% 0; }
+	100% { background-position: -200% 0; }
+}
+
+/* respect reduced-motion users: kill the decorative animations */
+@media (prefers-reduced-motion: reduce) {
+	body, body::before { animation: none !important; }
+}

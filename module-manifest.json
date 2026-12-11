@@ -1,0 +1,882 @@
+[
+  {
+    "module": "cli",
+    "file": "src/cli.lua",
+    "sha256": "7b763e90416cce73655e75b2d460367885f4921b19923c26b1ee67babbb8b66d",
+    "bytes": 8125,
+    "declared_sha256": "7b763e90416cce73655e75b2d460367885f4921b19923c26b1ee67babbb8b66d",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "colors",
+    "file": "src/colors.lua",
+    "sha256": "360d3385fcb920d73ffa32e2313eb0ec2c655c151fe592b97e683a876764de44",
+    "bytes": 1122,
+    "declared_sha256": "360d3385fcb920d73ffa32e2313eb0ec2c655c151fe592b97e683a876764de44",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "config",
+    "file": "src/config.lua",
+    "sha256": "38b9e2b080bd627fb9a2b4e97cb05e433faf4bbcbae6a64b8de9093eb42dd6c8",
+    "bytes": 919,
+    "declared_sha256": "38b9e2b080bd627fb9a2b4e97cb05e433faf4bbcbae6a64b8de9093eb42dd6c8",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "highlightlua",
+    "file": "src/highlightlua.lua",
+    "sha256": "59ee6168fbaf5dfe1917f607a8c6c8229d3e22d1db6d24543a9e36592e0440a3",
+    "bytes": 1981,
+    "declared_sha256": "59ee6168fbaf5dfe1917f607a8c6c8229d3e22d1db6d24543a9e36592e0440a3",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "logger",
+    "file": "src/logger.lua",
+    "sha256": "ac90f69f1095a890ce44e285584f6bdb752467e962d814adedf6778885250f0a",
+    "bytes": 1321,
+    "declared_sha256": "ac90f69f1095a890ce44e285584f6bdb752467e962d814adedf6778885250f0a",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "presets",
+    "file": "src/presets.lua",
+    "sha256": "62890dd14ef17fb0db0f9be3716d445e245de863e1c8bbb8656222c34c0f7466",
+    "bytes": 983,
+    "declared_sha256": "62890dd14ef17fb0db0f9be3716d445e245de863e1c8bbb8656222c34c0f7466",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua",
+    "file": "src/zerolua.lua",
+    "sha256": "d98eaf5d48e13226fd47f3209b5c14d477c72a20b8dd73d42dc4c650ef5631b8",
+    "bytes": 1680,
+    "declared_sha256": "d98eaf5d48e13226fd47f3209b5c14d477c72a20b8dd73d42dc4c650ef5631b8",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.ast",
+    "file": "src/zerolua/ast.lua",
+    "sha256": "ae41ca73adb53729173ea7c8b75722a6d8e4e073b883dcd43750216673517299",
+    "bytes": 17152,
+    "declared_sha256": "ae41ca73adb53729173ea7c8b75722a6d8e4e073b883dcd43750216673517299",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.build_entropy",
+    "file": "src/zerolua/build_entropy.lua",
+    "sha256": "3e490fc6908627b2cc306325649285dd345572f442333a445994ef727af22709",
+    "bytes": 1568,
+    "declared_sha256": "3e490fc6908627b2cc306325649285dd345572f442333a445994ef727af22709",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.aead",
+    "file": "src/zerolua/compiler/aead.lua",
+    "sha256": "e96c50f2decedc4344237d5e2676cd0f352454f11d56411e1232194e3b42dc90",
+    "bytes": 5544,
+    "declared_sha256": "e96c50f2decedc4344237d5e2676cd0f352454f11d56411e1232194e3b42dc90",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.anti_dynamic_armor",
+    "file": "src/zerolua/compiler/anti_dynamic_armor.lua",
+    "sha256": "1b27028567ea72b95f35c9f13f9111cc40f5794853e22459d0087f9a69339ae4",
+    "bytes": 1560,
+    "declared_sha256": "1b27028567ea72b95f35c9f13f9111cc40f5794853e22459d0087f9a69339ae4",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.block_encoder",
+    "file": "src/zerolua/compiler/block_encoder.lua",
+    "sha256": "48684f14a78a95ac8852eb6b34d9251495833f1e6b803eefc10ef6581dda542b",
+    "bytes": 3283,
+    "declared_sha256": "48684f14a78a95ac8852eb6b34d9251495833f1e6b803eefc10ef6581dda542b",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.buffer_encoder",
+    "file": "src/zerolua/compiler/buffer_encoder.lua",
+    "sha256": "3eae3fda896a1720bb74e990e132ccdb2f45e017990d6d8127a70cc99b8aee4c",
+    "bytes": 2315,
+    "declared_sha256": "3eae3fda896a1720bb74e990e132ccdb2f45e017990d6d8127a70cc99b8aee4c",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.bytecode_compiler",
+    "file": "src/zerolua/compiler/bytecode_compiler.lua",
+    "sha256": "e4cf589dcac986d67a0cfe13826355053baaa50b7e621a4dcf99c630ec32dc04",
+    "bytes": 129230,
+    "declared_sha256": "5f110055e81354136e1e5fd5795bd3fdfb4d18f1e2d30d7bfe950f96b60b9b1a",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.compiler_crypto",
+    "file": "src/zerolua/compiler/compiler_crypto.lua",
+    "sha256": "92703b5b9f44ed0bd87a38869881fefc4a6a614a9fadd3622efdeab1163e9325",
+    "bytes": 1566,
+    "declared_sha256": "92703b5b9f44ed0bd87a38869881fefc4a6a614a9fadd3622efdeab1163e9325",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.constant_fragmenter",
+    "file": "src/zerolua/compiler/constant_fragmenter.lua",
+    "sha256": "680a4ca79c284078360bd67185ac1c50562e4162a5cdc57973f0a0ce3ce5507e",
+    "bytes": 3239,
+    "declared_sha256": "680a4ca79c284078360bd67185ac1c50562e4162a5cdc57973f0a0ce3ce5507e",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.constant_runtime",
+    "file": "src/zerolua/compiler/constant_runtime.lua",
+    "sha256": "62a9f3289263fcf036d14c8fda5c91f2427fdde036a054dcea122bbe5b846237",
+    "bytes": 16874,
+    "declared_sha256": "62a9f3289263fcf036d14c8fda5c91f2427fdde036a054dcea122bbe5b846237",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.constant_synthesizer",
+    "file": "src/zerolua/compiler/constant_synthesizer.lua",
+    "sha256": "4b50fed214ed73ff49cfd9a1d97af849f344e574c1a59ecbfa8bc9ad737f61bc",
+    "bytes": 947,
+    "declared_sha256": "4b50fed214ed73ff49cfd9a1d97af849f344e574c1a59ecbfa8bc9ad737f61bc",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.container_seal",
+    "file": "src/zerolua/compiler/container_seal.lua",
+    "sha256": "397a9caeac608e6bb231c4e0e8b901b1dafab88dc23a4d8ccee0dfdcd018c675",
+    "bytes": 1514,
+    "declared_sha256": "397a9caeac608e6bb231c4e0e8b901b1dafab88dc23a4d8ccee0dfdcd018c675",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.dispatch_generator",
+    "file": "src/zerolua/compiler/dispatch_generator.lua",
+    "sha256": "e5849a7054453e3e2deaa8c09fec2f2c7b6e92a8c5723e8e39b97fb2498cb7a7",
+    "bytes": 20116,
+    "declared_sha256": "e5849a7054453e3e2deaa8c09fec2f2c7b6e92a8c5723e8e39b97fb2498cb7a7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.dispatch_layout",
+    "file": "src/zerolua/compiler/dispatch_layout.lua",
+    "sha256": "63f6f0b102b47e8613d06d7f74a64250916f920dfcdf765b3855daab2b0615f7",
+    "bytes": 5351,
+    "declared_sha256": "63f6f0b102b47e8613d06d7f74a64250916f920dfcdf765b3855daab2b0615f7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.effect_model",
+    "file": "src/zerolua/compiler/effect_model.lua",
+    "sha256": "9eb85dc74a534ab2ec1cace1043563a28520502c35029f9500e78507e29ba94b",
+    "bytes": 7642,
+    "declared_sha256": "9eb85dc74a534ab2ec1cace1043563a28520502c35029f9500e78507e29ba94b",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.error_opaquer",
+    "file": "src/zerolua/compiler/error_opaquer.lua",
+    "sha256": "a0375f18728e84c8bb23d2114ea5cbe808359a56e2663bf7a8276d0f3b5eaab5",
+    "bytes": 5556,
+    "declared_sha256": "a0375f18728e84c8bb23d2114ea5cbe808359a56e2663bf7a8276d0f3b5eaab5",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.fast_vm_runtime",
+    "file": "src/zerolua/compiler/fast_vm_runtime.lua",
+    "sha256": "437caaafe68b9f2bda7c66d366584fa3c84676c9e3f77d53e45603f137433724",
+    "bytes": 18630,
+    "declared_sha256": "437caaafe68b9f2bda7c66d366584fa3c84676c9e3f77d53e45603f137433724",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.graph_integrity",
+    "file": "src/zerolua/compiler/graph_integrity.lua",
+    "sha256": "137e135620d047a73fe0d3f14add938ca96dbe483d6ca06e222b6078d57eea29",
+    "bytes": 5864,
+    "declared_sha256": "137e135620d047a73fe0d3f14add938ca96dbe483d6ca06e222b6078d57eea29",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.graph_lowerer",
+    "file": "src/zerolua/compiler/graph_lowerer.lua",
+    "sha256": "90e5d0faefd4c255045bb8449da852d28892db3aebac7d6a17e6d4932ccbd0ca",
+    "bytes": 3243,
+    "declared_sha256": "90e5d0faefd4c255045bb8449da852d28892db3aebac7d6a17e6d4932ccbd0ca",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.graph_synthesizer",
+    "file": "src/zerolua/compiler/graph_synthesizer.lua",
+    "sha256": "42c911ad48e4483eff159a0de96cb01e7b8c5015775a6c0ef9fa8fb84bdfc9e8",
+    "bytes": 1899,
+    "declared_sha256": "c63eed6d2708243117732613907629300e94ce9110dd3b6850ed3705ad8809c3",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.graph_templates",
+    "file": "src/zerolua/compiler/graph_templates.lua",
+    "sha256": "37224f1220ad6856797f7e91d6322cc4ef3b6ad56a8ea243bc85006b24fb206b",
+    "bytes": 3832,
+    "declared_sha256": "37224f1220ad6856797f7e91d6322cc4ef3b6ad56a8ea243bc85006b24fb206b",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.instruction_schema_vnext",
+    "file": "src/zerolua/compiler/instruction_schema_vnext.lua",
+    "sha256": "7311030081af35fb82048c5b582c46cbafb672663d188fdf1806e3144c9b8665",
+    "bytes": 29277,
+    "declared_sha256": "7311030081af35fb82048c5b582c46cbafb672663d188fdf1806e3144c9b8665",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.ir_verifier",
+    "file": "src/zerolua/compiler/ir_verifier.lua",
+    "sha256": "1f290a81c766177507706329732dc953dbabafba1b50de805c898725c0c9fc45",
+    "bytes": 2511,
+    "declared_sha256": "1f290a81c766177507706329732dc953dbabafba1b50de805c898725c0c9fc45",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.isa",
+    "file": "src/zerolua/compiler/isa.lua",
+    "sha256": "1061171d43effa1f117e41999c8502caaf8bf7ed6d7a632aea5ef83540e3b6a5",
+    "bytes": 3394,
+    "declared_sha256": "1061171d43effa1f117e41999c8502caaf8bf7ed6d7a632aea5ef83540e3b6a5",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.key_schedule",
+    "file": "src/zerolua/compiler/key_schedule.lua",
+    "sha256": "0a528b5a728165a2508fe083a0db019f2cfff912ad0d8a68e1262abca1fba79a",
+    "bytes": 11061,
+    "declared_sha256": "2f0a249b053009575a25c82c4dd886a2310d8ca992a5fd5e0112bb4541b470a8",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.layout_plan",
+    "file": "src/zerolua/compiler/layout_plan.lua",
+    "sha256": "9418854d5850a74fb3d8e3bdad8c2c818b7d8549d1dff7f9c7a893e8ed386412",
+    "bytes": 10884,
+    "declared_sha256": "f726051eec553ab5332a39238881c36879249a2853f43abbe06c348735a9d0e0",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.micro_isa",
+    "file": "src/zerolua/compiler/micro_isa.lua",
+    "sha256": "ab795333bc5778db62c82f29c47dfaeb6e1d37719239ab1e1a3aeeea915f40cd",
+    "bytes": 1888,
+    "declared_sha256": "ab795333bc5778db62c82f29c47dfaeb6e1d37719239ab1e1a3aeeea915f40cd",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.micro_ops",
+    "file": "src/zerolua/compiler/micro_ops.lua",
+    "sha256": "2e91317a98b3f9737cb32b7e04b27b2c5a27e7513853c988eab3348486a11df0",
+    "bytes": 3415,
+    "declared_sha256": "2e91317a98b3f9737cb32b7e04b27b2c5a27e7513853c988eab3348486a11df0",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.micro_vm",
+    "file": "src/zerolua/compiler/micro_vm.lua",
+    "sha256": "111364be19ef5c99f49038e8e37552f4b36dd74487b7eee75922541ed328edd0",
+    "bytes": 15330,
+    "declared_sha256": "111364be19ef5c99f49038e8e37552f4b36dd74487b7eee75922541ed328edd0",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.native_graphs",
+    "file": "src/zerolua/compiler/native_graphs.lua",
+    "sha256": "b77036e6229a8a4fc7041d5febbe0fc124f05d4203a8ec5fa5f115f1ae0f79f7",
+    "bytes": 9380,
+    "declared_sha256": "b77036e6229a8a4fc7041d5febbe0fc124f05d4203a8ec5fa5f115f1ae0f79f7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.operand_codec",
+    "file": "src/zerolua/compiler/operand_codec.lua",
+    "sha256": "733a8bb6dcd172d0374b512b9a1eb1b6e6bfefe0eee1a3a6b5ce7d3d86c56ab9",
+    "bytes": 4439,
+    "declared_sha256": "733a8bb6dcd172d0374b512b9a1eb1b6e6bfefe0eee1a3a6b5ce7d3d86c56ab9",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.outer_vm",
+    "file": "src/zerolua/compiler/outer_vm.lua",
+    "sha256": "1e625f77e104531a24514f0fbe926f3c1455a36ddda8b1d838bb230310c8ebe9",
+    "bytes": 4571,
+    "declared_sha256": "1e625f77e104531a24514f0fbe926f3c1455a36ddda8b1d838bb230310c8ebe9",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.protection_policy",
+    "file": "src/zerolua/compiler/protection_policy.lua",
+    "sha256": "2426fe56fbeba2323be131fe175a9c8497355e5801831340cafcea3641924fed",
+    "bytes": 3568,
+    "declared_sha256": "2426fe56fbeba2323be131fe175a9c8497355e5801831340cafcea3641924fed",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.recipe_catalog",
+    "file": "src/zerolua/compiler/recipe_catalog.lua",
+    "sha256": "855a7d4639da3da105a465f2003ccbd38182068ecdb56b5e48a406a841d5c114",
+    "bytes": 36034,
+    "declared_sha256": "92d9e90858e05d5ec9b6a2e88a8c2046f510be29b51b1b9a7db1826136c356df",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.recipe_generator",
+    "file": "src/zerolua/compiler/recipe_generator.lua",
+    "sha256": "086c0917b16ed632392edb304d27af144ec738cb76006067a3bfde247f4126d3",
+    "bytes": 6054,
+    "declared_sha256": "fa98b83b0fe4b2280153ed53d876742f3ad3af7e0f07dcd834737df880606a4a",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.region_auth",
+    "file": "src/zerolua/compiler/region_auth.lua",
+    "sha256": "5979ec0e9418b6e88f2d30968e534ac3882be4f0330a4c5fa5dc27bc2073184d",
+    "bytes": 3492,
+    "declared_sha256": "5979ec0e9418b6e88f2d30968e534ac3882be4f0330a4c5fa5dc27bc2073184d",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.region_decoder",
+    "file": "src/zerolua/compiler/region_decoder.lua",
+    "sha256": "106484a08f1a61954f436c2eb8e303c3f5df2e714ee1db5b85b2b3bab5f8d9e1",
+    "bytes": 90088,
+    "declared_sha256": "106484a08f1a61954f436c2eb8e303c3f5df2e714ee1db5b85b2b3bab5f8d9e1",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.region_encoder",
+    "file": "src/zerolua/compiler/region_encoder.lua",
+    "sha256": "3d6a88f12bf5a0109d2abe5e2045024e47fb7bfd53594100b7c9b5aec53748c7",
+    "bytes": 11997,
+    "declared_sha256": "3d6a88f12bf5a0109d2abe5e2045024e47fb7bfd53594100b7c9b5aec53748c7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.region_format",
+    "file": "src/zerolua/compiler/region_format.lua",
+    "sha256": "ec26c669ee71a016630336cdf7f843e0258a539d73ccc6be8aab29d97cce6355",
+    "bytes": 1151,
+    "declared_sha256": "ec26c669ee71a016630336cdf7f843e0258a539d73ccc6be8aab29d97cce6355",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.region_layout",
+    "file": "src/zerolua/compiler/region_layout.lua",
+    "sha256": "5a806a9d2b5137d1aa7878dc2e142ab8bc729367128fd5515cdba7ea1e0d7dcc",
+    "bytes": 2044,
+    "declared_sha256": "5a806a9d2b5137d1aa7878dc2e142ab8bc729367128fd5515cdba7ea1e0d7dcc",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.register_mapper",
+    "file": "src/zerolua/compiler/register_mapper.lua",
+    "sha256": "b9e059f98ec220bc5a4db1a9a0fa1275873440847d6908adfa16b6b419cb3c33",
+    "bytes": 3872,
+    "declared_sha256": "b9e059f98ec220bc5a4db1a9a0fa1275873440847d6908adfa16b6b419cb3c33",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.runtime_fingerprint",
+    "file": "src/zerolua/compiler/runtime_fingerprint.lua",
+    "sha256": "bc3daf10a5df417b52f0e94f504134356d5a4da8fba784667a6563ed033f6a05",
+    "bytes": 8376,
+    "declared_sha256": "2f6ff38ca7344e5237454b04f5567a23c133b1bfba1351e58fc5b9feabfa152d",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.semantic_ir",
+    "file": "src/zerolua/compiler/semantic_ir.lua",
+    "sha256": "665f1a66473c95c7936e2c92b4f79b3fdc83c7717197f1b0894b3d90cac416ee",
+    "bytes": 1602,
+    "declared_sha256": "665f1a66473c95c7936e2c92b4f79b3fdc83c7717197f1b0894b3d90cac416ee",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.semantic_lowerer",
+    "file": "src/zerolua/compiler/semantic_lowerer.lua",
+    "sha256": "b7d37e41c8beca346cb74d0b928a235831f0728648a4fab4ea93580c81ef2aa5",
+    "bytes": 1581,
+    "declared_sha256": "b7d37e41c8beca346cb74d0b928a235831f0728648a4fab4ea93580c81ef2aa5",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.semantic_profiles",
+    "file": "src/zerolua/compiler/semantic_profiles.lua",
+    "sha256": "dd49adc7b4f45a4a83cfbe2a1a4bd9c6b557138345b346383b95370d3653b929",
+    "bytes": 1553,
+    "declared_sha256": "dd49adc7b4f45a4a83cfbe2a1a4bd9c6b557138345b346383b95370d3653b929",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.sha256",
+    "file": "src/zerolua/compiler/sha256.lua",
+    "sha256": "bac6756881ff3de2af7daec0d0ab9bd2cd22dc45b4365a26039ebf595dbedfe7",
+    "bytes": 4581,
+    "declared_sha256": "bac6756881ff3de2af7daec0d0ab9bd2cd22dc45b4365a26039ebf595dbedfe7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.stream_encoder",
+    "file": "src/zerolua/compiler/stream_encoder.lua",
+    "sha256": "bc5b732bd19719db2b91e97741c710abf23c35a75a9fb55d3660b60f1c62726b",
+    "bytes": 6665,
+    "declared_sha256": "bc5b732bd19719db2b91e97741c710abf23c35a75a9fb55d3660b60f1c62726b",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.string_crypto",
+    "file": "src/zerolua/compiler/string_crypto.lua",
+    "sha256": "829a9701fa7e271d4c6005ae3d8d758c0bbad636ec1599cfeef93d4a8eda50d0",
+    "bytes": 7873,
+    "declared_sha256": "829a9701fa7e271d4c6005ae3d8d758c0bbad636ec1599cfeef93d4a8eda50d0",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.string_fragmenter",
+    "file": "src/zerolua/compiler/string_fragmenter.lua",
+    "sha256": "c8f40f4cdefea9d8ae41b79b3e2844de502336a3f708c2c7d5daae8500ca7b47",
+    "bytes": 3451,
+    "declared_sha256": "c8f40f4cdefea9d8ae41b79b3e2844de502336a3f708c2c7d5daae8500ca7b47",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.superinstruction_optimizer",
+    "file": "src/zerolua/compiler/superinstruction_optimizer.lua",
+    "sha256": "7cc37c187793ee51d10c2a76785914550997ad191ab8e977f516c6b51d87d14c",
+    "bytes": 24324,
+    "declared_sha256": "7cc37c187793ee51d10c2a76785914550997ad191ab8e977f516c6b51d87d14c",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.compiler.vm_profiles",
+    "file": "src/zerolua/compiler/vm_profiles.lua",
+    "sha256": "90fdd2ddb6b4eadf27a443eea67d2553976a322eba63438c482f6009faad68b7",
+    "bytes": 14049,
+    "declared_sha256": "436859a90ab2e60f7593ca8fd3c32f2389a106d60fa373bbf0d61eaa3ad1b590",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.compiler.vm_runtime",
+    "file": "src/zerolua/compiler/vm_runtime.lua",
+    "sha256": "66ee245ebfa5e14ab31aa8557983f6477b9d1c7bf3074b86ce671f375e781ad2",
+    "bytes": 218862,
+    "declared_sha256": "f26545e853295a951b20c8a380b648de7f2bdb5ada38669fde0f5323b73c6ccf",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.enums",
+    "file": "src/zerolua/enums.lua",
+    "sha256": "f125896135ec10d9fa021cf012cb807134e30e291b6120cb0154a1e8f52a190e",
+    "bytes": 2670,
+    "declared_sha256": "f125896135ec10d9fa021cf012cb807134e30e291b6120cb0154a1e8f52a190e",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators",
+    "file": "src/zerolua/namegenerators.lua",
+    "sha256": "f3db0a5d7ad47287b88a64a06fda5b961d30ccc21162e5e93637874d8d7858fc",
+    "bytes": 444,
+    "declared_sha256": "f3db0a5d7ad47287b88a64a06fda5b961d30ccc21162e5e93637874d8d7858fc",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators.Il",
+    "file": "src/zerolua/namegenerators/Il.lua",
+    "sha256": "8f85c983f6ef6f20bb50daae18c6251c47e011052ba808cd68c42537ada4ebb4",
+    "bytes": 931,
+    "declared_sha256": "8f85c983f6ef6f20bb50daae18c6251c47e011052ba808cd68c42537ada4ebb4",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators.confuse",
+    "file": "src/zerolua/namegenerators/confuse.lua",
+    "sha256": "84ce8597fb1fd914c20025639a766b36135dfa6659cba47c90b83f1a76d8e3f9",
+    "bytes": 2607,
+    "declared_sha256": "84ce8597fb1fd914c20025639a766b36135dfa6659cba47c90b83f1a76d8e3f9",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators.mangled",
+    "file": "src/zerolua/namegenerators/mangled.lua",
+    "sha256": "0fea4398bf0d34ec2f73353dbd014f42be6010210deb6d3b04e0af3cee2b6bb9",
+    "bytes": 936,
+    "declared_sha256": "0fea4398bf0d34ec2f73353dbd014f42be6010210deb6d3b04e0af3cee2b6bb9",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators.mangled_shuffled",
+    "file": "src/zerolua/namegenerators/mangled_shuffled.lua",
+    "sha256": "7004e648df75e167d1f962ef6bd9ac861ea3dce3fe8dc77d36b0e793c9d48e9e",
+    "bytes": 2654,
+    "declared_sha256": "7004e648df75e167d1f962ef6bd9ac861ea3dce3fe8dc77d36b0e793c9d48e9e",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators.number",
+    "file": "src/zerolua/namegenerators/number.lua",
+    "sha256": "64c95f36537e1f4c25c356579ba8eb5110660d7c231f0aff5e90bf70b94fbf44",
+    "bytes": 276,
+    "declared_sha256": "64c95f36537e1f4c25c356579ba8eb5110660d7c231f0aff5e90bf70b94fbf44",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators.radix",
+    "file": "src/zerolua/namegenerators/radix.lua",
+    "sha256": "95452036aeaba1a361e0ce5f79139544e663fc197cdc599abeb0e1a855e74e81",
+    "bytes": 579,
+    "declared_sha256": "95452036aeaba1a361e0ce5f79139544e663fc197cdc599abeb0e1a855e74e81",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.namegenerators.zero_lua",
+    "file": "src/zerolua/namegenerators/zero_lua.lua",
+    "sha256": "4a8359570eea459c4b47697e83a16304d63d4a02cb0a35ab0f905b8a99308b07",
+    "bytes": 2120,
+    "declared_sha256": "4a8359570eea459c4b47697e83a16304d63d4a02cb0a35ab0f905b8a99308b07",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.parser",
+    "file": "src/zerolua/parser.lua",
+    "sha256": "5108dd938230d4246a08bf4b10a4a379184e758b7b9c6349bf523d9861333733",
+    "bytes": 28393,
+    "declared_sha256": "5108dd938230d4246a08bf4b10a4a379184e758b7b9c6349bf523d9861333733",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.pipeline",
+    "file": "src/zerolua/pipeline.lua",
+    "sha256": "8604f209420b8d60ee81e47bd00b2ddabac1adf9d64ca3ac04ad05275d22158f",
+    "bytes": 10893,
+    "declared_sha256": "8604f209420b8d60ee81e47bd00b2ddabac1adf9d64ca3ac04ad05275d22158f",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.randomLiterals",
+    "file": "src/zerolua/randomLiterals.lua",
+    "sha256": "b2306bf4a7666aa7111178eb4c868aff2cce84b07bda856eeb6ec16867926041",
+    "bytes": 1126,
+    "declared_sha256": "b2306bf4a7666aa7111178eb4c868aff2cce84b07bda856eeb6ec16867926041",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.randomStrings",
+    "file": "src/zerolua/randomStrings.lua",
+    "sha256": "a273186242a5cd1a93fd726f5dc698acfbd7a2764f791927d70067d2356ab66d",
+    "bytes": 928,
+    "declared_sha256": "a273186242a5cd1a93fd726f5dc698acfbd7a2764f791927d70067d2356ab66d",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.random_domains",
+    "file": "src/zerolua/random_domains.lua",
+    "sha256": "e2cb77d147550a7a102c3a3d37bd49e72ac2f757a67bc8d49a2f656854bb4de7",
+    "bytes": 6839,
+    "declared_sha256": "e2cb77d147550a7a102c3a3d37bd49e72ac2f757a67bc8d49a2f656854bb4de7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.scope",
+    "file": "src/zerolua/scope.lua",
+    "sha256": "31536f198529277bd1bd5563d83142e4918926d079a0c988df4d391387b735ea",
+    "bytes": 9085,
+    "declared_sha256": "31536f198529277bd1bd5563d83142e4918926d079a0c988df4d391387b735ea",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.std_api_names",
+    "file": "src/zerolua/std_api_names.lua",
+    "sha256": "060676c27bea6a1427824e870e9bc070c1f7d8a259eb6083f02bbcc9066d9d31",
+    "bytes": 3783,
+    "declared_sha256": "060676c27bea6a1427824e870e9bc070c1f7d8a259eb6083f02bbcc9066d9d31",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.step",
+    "file": "src/zerolua/step.lua",
+    "sha256": "1c414fdad89a6ccfa1ba7623738124fd5a0f39482614c9bffc78b6a575b7d5c7",
+    "bytes": 2372,
+    "declared_sha256": "1c414fdad89a6ccfa1ba7623738124fd5a0f39482614c9bffc78b6a575b7d5c7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps",
+    "file": "src/zerolua/steps.lua",
+    "sha256": "4f5662f542ec8278ef787a4cefd4cc5b672cd0fd16bb8023bfc9c0b82c64d9c3",
+    "bytes": 1810,
+    "declared_sha256": "4f5662f542ec8278ef787a4cefd4cc5b672cd0fd16bb8023bfc9c0b82c64d9c3",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.AddVararg",
+    "file": "src/zerolua/steps/AddVararg.lua",
+    "sha256": "4ac4ea502f44e8fbefd46ca21d8489071cce2cf8692e1275ab79c134b2357d7f",
+    "bytes": 970,
+    "declared_sha256": "4ac4ea502f44e8fbefd46ca21d8489071cce2cf8692e1275ab79c134b2357d7f",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.Anti25msTrace",
+    "file": "src/zerolua/steps/Anti25msTrace.lua",
+    "sha256": "326f7e012d71a4d9d6f88342569f84574c7c0d56f6c024cb20e3a59847cf43e3",
+    "bytes": 2637,
+    "declared_sha256": "326f7e012d71a4d9d6f88342569f84574c7c0d56f6c024cb20e3a59847cf43e3",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.AntiHook",
+    "file": "src/zerolua/steps/AntiHook.lua",
+    "sha256": "0acbf75ecee416258398e02735ea67cbb48cd977574a228202ce38a04112c1c9",
+    "bytes": 8175,
+    "declared_sha256": "0acbf75ecee416258398e02735ea67cbb48cd977574a228202ce38a04112c1c9",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.AntiOfflineSimulation",
+    "file": "src/zerolua/steps/AntiOfflineSimulation.lua",
+    "sha256": "7407e3e02a2df82fccb18fc6892be10a6d39e18135234d03755851b74de509b0",
+    "bytes": 13241,
+    "declared_sha256": "7407e3e02a2df82fccb18fc6892be10a6d39e18135234d03755851b74de509b0",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.AntiProxyProbe",
+    "file": "src/zerolua/steps/AntiProxyProbe.lua",
+    "sha256": "af38774fdb2ff689c0b7a9ca1d918d7c7ed0cbb29ca1b88d71d3e929caa93f50",
+    "bytes": 5915,
+    "declared_sha256": "af38774fdb2ff689c0b7a9ca1d918d7c7ed0cbb29ca1b88d71d3e929caa93f50",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.AntiTamper",
+    "file": "src/zerolua/steps/AntiTamper.lua",
+    "sha256": "c5eb40635ab1e9de70ad1713c5dc7a359640e0c2e0311b95b9e00d14f9b12e89",
+    "bytes": 53030,
+    "declared_sha256": "c5eb40635ab1e9de70ad1713c5dc7a359640e0c2e0311b95b9e00d14f9b12e89",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.AntiTiming",
+    "file": "src/zerolua/steps/AntiTiming.lua",
+    "sha256": "2cc73cfb475cf7798c1258c460d52871e033677e910073135fb7a4d4259beb86",
+    "bytes": 4111,
+    "declared_sha256": "2cc73cfb475cf7798c1258c460d52871e033677e910073135fb7a4d4259beb86",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.ApiHashing",
+    "file": "src/zerolua/steps/ApiHashing.lua",
+    "sha256": "3e9f0a40bab266ff42fe03630e07c5b9dabab6f806be4a8bac71bdb94689a21c",
+    "bytes": 1851,
+    "declared_sha256": "3e9f0a40bab266ff42fe03630e07c5b9dabab6f806be4a8bac71bdb94689a21c",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.Base85Encoder",
+    "file": "src/zerolua/steps/Base85Encoder.lua",
+    "sha256": "e8aa0ea9462ec6799df9fe2e9605865aff6c9c1fc4b285a1227963993532623f",
+    "bytes": 7189,
+    "declared_sha256": "e8aa0ea9462ec6799df9fe2e9605865aff6c9c1fc4b285a1227963993532623f",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.ClosureIntegrity",
+    "file": "src/zerolua/steps/ClosureIntegrity.lua",
+    "sha256": "2c09ee729cf1115bf6c1416bf1e966c0da34e1bb31a3905ba80ea200bcdf454c",
+    "bytes": 8129,
+    "declared_sha256": "2c09ee729cf1115bf6c1416bf1e966c0da34e1bb31a3905ba80ea200bcdf454c",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.ConstantArray",
+    "file": "src/zerolua/steps/ConstantArray.lua",
+    "sha256": "faa7383332f97c2341490cdca805c6d46e81b79c6ece5086215258764fad75c2",
+    "bytes": 24323,
+    "declared_sha256": "390cc23c9dd77b06797c21c91ad768959f221471f0184a4e773ab7e74c013329",
+    "declared_hash_matches": false
+  },
+  {
+    "module": "zerolua.steps.ControlFlowFlattening",
+    "file": "src/zerolua/steps/ControlFlowFlattening.lua",
+    "sha256": "acdc577191b5879ef6817611644685b15846ddf4f58a4b432abce1079aae4f0b",
+    "bytes": 6195,
+    "declared_sha256": "acdc577191b5879ef6817611644685b15846ddf4f58a4b432abce1079aae4f0b",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.EncryptStrings",
+    "file": "src/zerolua/steps/EncryptStrings.lua",
+    "sha256": "1a1c3b02a8d4d51b2bee529bb6d60df30229f32a7d4638d68ef2405aa3d467dc",
+    "bytes": 8024,
+    "declared_sha256": "1a1c3b02a8d4d51b2bee529bb6d60df30229f32a7d4638d68ef2405aa3d467dc",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.HookCompatibility",
+    "file": "src/zerolua/steps/HookCompatibility.lua",
+    "sha256": "91f7d94d1d92ac2bba35847174b6c800b7b92528c0a1512e5d8a5d7fc89c80f3",
+    "bytes": 10203,
+    "declared_sha256": "91f7d94d1d92ac2bba35847174b6c800b7b92528c0a1512e5d8a5d7fc89c80f3",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.JunkCode",
+    "file": "src/zerolua/steps/JunkCode.lua",
+    "sha256": "b44804f5919ba175f91cf9b1dbd56fdcda1418157a714b06dc2ceb4fc121f379",
+    "bytes": 5101,
+    "declared_sha256": "b44804f5919ba175f91cf9b1dbd56fdcda1418157a714b06dc2ceb4fc121f379",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.MBAExpressions",
+    "file": "src/zerolua/steps/MBAExpressions.lua",
+    "sha256": "ea909d15a188f55450343422f99617dd9189d45646a1858971a36a69fbd134b7",
+    "bytes": 6228,
+    "declared_sha256": "ea909d15a188f55450343422f99617dd9189d45646a1858971a36a69fbd134b7",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.MacroProcessor",
+    "file": "src/zerolua/steps/MacroProcessor.lua",
+    "sha256": "77bda1ad452a11c21927828cba6a24a49115ce3e1d0431003f0754a356ddf697",
+    "bytes": 2040,
+    "declared_sha256": "77bda1ad452a11c21927828cba6a24a49115ce3e1d0431003f0754a356ddf697",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.MathStringEscape",
+    "file": "src/zerolua/steps/MathStringEscape.lua",
+    "sha256": "98c1ec59dc969f0004641dbafaec5d8f215f24579d8a3c92c58208e4c8b31024",
+    "bytes": 3207,
+    "declared_sha256": "98c1ec59dc969f0004641dbafaec5d8f215f24579d8a3c92c58208e4c8b31024",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.NumbersToExpressions",
+    "file": "src/zerolua/steps/NumbersToExpressions.lua",
+    "sha256": "d35f575688cdaff173915c3ae006eebb6e527a684ae4d7b803489dd24981c8f6",
+    "bytes": 5824,
+    "declared_sha256": "d35f575688cdaff173915c3ae006eebb6e527a684ae4d7b803489dd24981c8f6",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.OpaquePredicates",
+    "file": "src/zerolua/steps/OpaquePredicates.lua",
+    "sha256": "0dca554eae32caf7c79c5383727212a63a9cec105ce1982335600e3e9cd9b7b5",
+    "bytes": 8667,
+    "declared_sha256": "0dca554eae32caf7c79c5383727212a63a9cec105ce1982335600e3e9cd9b7b5",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.PolymorphicStringEscape",
+    "file": "src/zerolua/steps/PolymorphicStringEscape.lua",
+    "sha256": "8f7330dfc6450d7f6c9259a8ce3d745a2bfbafe9e4c66ca1ec834e7d39aae8bb",
+    "bytes": 1968,
+    "declared_sha256": "8f7330dfc6450d7f6c9259a8ce3d745a2bfbafe9e4c66ca1ec834e7d39aae8bb",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.ProxifyLocals",
+    "file": "src/zerolua/steps/ProxifyLocals.lua",
+    "sha256": "6c9e0df52445ffae3c4040504df7af0cf872bc25f705a11fad34ccd82b136121",
+    "bytes": 13321,
+    "declared_sha256": "6c9e0df52445ffae3c4040504df7af0cf872bc25f705a11fad34ccd82b136121",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.SplitStrings",
+    "file": "src/zerolua/steps/SplitStrings.lua",
+    "sha256": "cc6fc1c967c3f278fc81b8d4c8ccb1e2be6c55129c8327a6a60f23dc86970377",
+    "bytes": 10912,
+    "declared_sha256": "cc6fc1c967c3f278fc81b8d4c8ccb1e2be6c55129c8327a6a60f23dc86970377",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.TrollHoneypots",
+    "file": "src/zerolua/steps/TrollHoneypots.lua",
+    "sha256": "c0cb01c2fd304fef9459ed54a2bf0ce3e4dfc446c66588071cfcdc6c83f56ffb",
+    "bytes": 2812,
+    "declared_sha256": "c0cb01c2fd304fef9459ed54a2bf0ce3e4dfc446c66588071cfcdc6c83f56ffb",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.Vmify",
+    "file": "src/zerolua/steps/Vmify.lua",
+    "sha256": "80bb3060e38edd5e631235207ade0a029a3285680c5a846a5885747e45459d2d",
+    "bytes": 3602,
+    "declared_sha256": "80bb3060e38edd5e631235207ade0a029a3285680c5a846a5885747e45459d2d",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.Watermark",
+    "file": "src/zerolua/steps/Watermark.lua",
+    "sha256": "8f3228a7377a2abc1484dc45784c44174609acd23dcc5a4ec284a04709d58123",
+    "bytes": 1748,
+    "declared_sha256": "8f3228a7377a2abc1484dc45784c44174609acd23dcc5a4ec284a04709d58123",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.WatermarkCheck",
+    "file": "src/zerolua/steps/WatermarkCheck.lua",
+    "sha256": "92679213b2b863a26e63b81ea44cdda3ea780a245f2c5ed9d1bf599fd8d1f447",
+    "bytes": 1678,
+    "declared_sha256": "92679213b2b863a26e63b81ea44cdda3ea780a245f2c5ed9d1bf599fd8d1f447",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.steps.WrapInFunction",
+    "file": "src/zerolua/steps/WrapInFunction.lua",
+    "sha256": "01021f995a09bbb8730f67693bf84216be6e11a9f67781a2212a2e67f03a6a9c",
+    "bytes": 1079,
+    "declared_sha256": "01021f995a09bbb8730f67693bf84216be6e11a9f67781a2212a2e67f03a6a9c",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.syntax_inject",
+    "file": "src/zerolua/syntax_inject.lua",
+    "sha256": "f443ed6153b28444a99d1536d4d1a6db8aea3e3505ae8c35f36be5f7074c9729",
+    "bytes": 927,
+    "declared_sha256": "f443ed6153b28444a99d1536d4d1a6db8aea3e3505ae8c35f36be5f7074c9729",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.tokenizer",
+    "file": "src/zerolua/tokenizer.lua",
+    "sha256": "3114c0b6df41f49659a862468cfb81c926c146c9b29fd14ddd63193b2e5a8f62",
+    "bytes": 15549,
+    "declared_sha256": "3114c0b6df41f49659a862468cfb81c926c146c9b29fd14ddd63193b2e5a8f62",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.unparser",
+    "file": "src/zerolua/unparser.lua",
+    "sha256": "24b86f9b036c0b89fd338d3700b75359b9a36189b855fe6b32d2a9e720c75465",
+    "bytes": 25806,
+    "declared_sha256": "24b86f9b036c0b89fd338d3700b75359b9a36189b855fe6b32d2a9e720c75465",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.util",
+    "file": "src/zerolua/util.lua",
+    "sha256": "a67c8c951572305258050d589f94c35b384e8e8dd16a640377b539ee70725c4b",
+    "bytes": 2066,
+    "declared_sha256": "a67c8c951572305258050d589f94c35b384e8e8dd16a640377b539ee70725c4b",
+    "declared_hash_matches": true
+  },
+  {
+    "module": "zerolua.visitast",
+    "file": "src/zerolua/visitast.lua",
+    "sha256": "41867712adb8900610f7c7f804992ad3c38e06e34654cd660dab06e0e874f2e9",
+    "bytes": 10057,
+    "declared_sha256": "41867712adb8900610f7c7f804992ad3c38e06e34654cd660dab06e0e874f2e9",
+    "declared_hash_matches": true
+  }
+]

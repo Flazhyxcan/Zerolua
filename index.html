@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Zero Lua v10.1 — Local archive</title><link rel="stylesheet" href="./assets/index-CuWc7Gm0.css">
+<link rel="stylesheet" href="./assets/zerolua-rework.css"></head><body>
+<div id="root"></div><script type="module">
+if (location.protocol === 'file:') {
+  document.getElementById('root').textContent = 'Please start the local server using START-WINDOWS.bat or python serve.py, then open http://127.0.0.1:8765/.';
+} else {
+  globalThis.__embeddedWorkerURL = new URL('./assets/zeroLua.worker-CybPbk4T.js', location.href).href;
+  import('./assets/index-C-c6FOhI.js').catch(e => { document.getElementById('root').textContent = 'Startup error: ' + e.message; console.error(e); });
+}
+</script></body></html>
